@@ -198,8 +198,6 @@ body {
   z-index: 1;
   opacity: '1';
   mix-blend-mode: overlay;
-  /* background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0 0 0 0 1'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); */
-  /* background-size: 720px 720px; */
 }
 
 /* Coarser secondary grain — chunky organic texture */
@@ -210,8 +208,6 @@ body {
   z-index: 1;
   opacity: 0.30;
   mix-blend-mode: overlay;
-  /* background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0 0 0 0 1'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
-  background-size: 1280px 1280px; */
 }
 
 /* Mid-frequency grain — extra break-up */
@@ -222,8 +218,6 @@ body {
   z-index: 1;
   opacity: 0.30;
   mix-blend-mode: overlay;
-  /* background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0.33 0.33 0.33 0 0  0 0 0 0 1'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); */
-  /* background-size: 880px 880px; */
 }
 
 /* Ambient orb base */
